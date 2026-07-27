@@ -1,683 +1,381 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="sakura">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nurana Jafarova - Fullstack Developer</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Nurana Jafarova — Software Engineer & Backend Developer. Building scalable, reliable digital products." />
+<meta name="author" content="Nurana Jafarova" />
+<title>Nurana Jafarova — Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class="cursor-dot" data-cursor-dot></div>
-    <div class="cursor-outline" data-cursor-outline></div>
 
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <span class="logo-text">Nurana</span>
-                <span class="logo-accent">Jafarova</span>
-            </div>
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+<!-- Decorations -->
 
-    <section id="home" class="hero-section">
-        <div class="particles" id="particles"></div>
-        <div class="hero-content">
-            <div class="hero-text">
-                <p class="greeting">Hello, I'm</p>
-                <h1 class="name">Nurana Jafarova</h1>
-                <div class="typing-container">
-                    <span class="typing-text"></span>
-                    <span class="cursor-blink">|</span>
-                </div>
-                <p class="hero-description">
-                    Passionate Fullstack Developer crafting elegant digital experiences with modern technologies
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                </div>
-                <div class="social-links">
-                    <a href="https://github.com/NuranaJafar" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="www.linkedin.com/in/nurana-jafarova-381134207" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://discord.com/users/nuranajafar" target="_blank" class="social-icon" aria-label="Discord"><i class="fab fa-discord"></i></a>
-                    <a href="https://www.instagram.com/nuranadeveloper" target="_blank" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="mailto:nuranadevelopee@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="image-wrapper">
-                    <div class="floating-shape shape-1"></div>
-                    <div class="floating-shape shape-2"></div>
-                    <div class="floating-shape shape-3"></div>
-                    <div class="profile-placeholder">
-                        <img src="images/Nurana.jpg" alt="Nurana Jafarova">
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <div class="arrow">
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </section>
 
-    <section id="about" class="about-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">Get To Know Me</span>
-                <h2 class="section-title">About Me</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-image-container">
-                    <div class="about-image">
-                        <div class="image-overlay"></div>
-                        <div class="about-placeholder">
-                            <i class="fas fa-code"></i>
-                        </div>
-                    </div>
-                    <div class="floating-badge badge-1">
-                        <i class="fas fa-graduation-cap"></i>
-                        <span>Computer Science Student</span>
-                    </div>
-                    <div class="floating-badge badge-2">
-                        <i class="fas fa-laptop-code"></i>
-                        <span>Fullstack Developer</span>
-                    </div>
-                </div>
-                <div class="about-text">
-                    <h3>Hi, I'm Nurana! <span class="flag-emoji">🇦🇿</span></h3>
-                    <p>
-                        I'm a passionate <strong>Frontend Developer from Azerbaijan</strong>, dedicated to building innovative web applications 
-                        that combine beautiful design with powerful functionality. I specialize in creating modern, functional, and 
-                        user-oriented web applications with a focus on <strong>responsive design</strong> and exceptional user experience.
-                    </p>
-                    <p>
-                        I love working with <strong>UI/UX design</strong>, creating clean interfaces with soft color palettes, smooth animations, 
-                        and luxurious visual elements. I'm also actively developing <strong>Discord bots</strong> with advanced features, 
-                        styled embeds, and creative themes for various communities.
-                    </p>
-                    <p>
-                        Currently pursuing my <strong>Computer Science degree</strong> at the University of the People (since 2025), 
-                        I'm expanding my knowledge in software development while actively building projects with modern technologies. 
-                        I'm enrolled in Fullstack Developer courses at <strong>EllinMCC</strong>, where I'm mastering both 
-                        frontend and backend development, with a focus on <strong>C#</strong> and backend technologies.
-                    </p>
-                    <p>
-                        My background includes a degree in <strong>Preschool Education</strong> from Odlar Yurdu University 
-                        (2023-2025), which has enhanced my communication skills and understanding of user-centered design.
-                    </p>
-                    <div class="about-highlights">
-                        <div class="highlight-item">
-                            <i class="fas fa-palette"></i>
-                            <span>UI/UX Design</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-mobile-alt"></i>
-                            <span>Responsive Design</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fab fa-discord"></i>
-                            <span>Discord Bots</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-code"></i>
-                            <span>Clean Code</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-lightbulb"></i>
-                            <span>Problem Solver</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-graduation-cap"></i>
-                            <span>Quick Learner</span>
-                        </div>
-                    </div>
-                    <a href="#contact" class="btn btn-primary">Let's Work Together</a>
-                </div>
-            </div>
-        </div>
-    </section>
+<!-- ====== HEADER ====== -->
+<header class="site-header" id="siteHeader">
+  <div class="logo">
+    <span class="logo-icon">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/></svg>
+    </span>
+    <span class="logo-text">NuranaJafarova<span class="dot">.</span></span>
+  </div>
 
-    <section id="skills" class="skills-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">What I Know</span>
-                <h2 class="section-title">My Skills</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="skills-content">
-                <div class="skills-category">
-                    <div class="category-header">
-                        <i class="fas fa-palette"></i>
-                        <h3>Frontend Development</h3>
-                    </div>
-                    <div class="skills-grid">
-                        <div class="skill-card">
-                            <div class="skill-icon">
-                                <i class="fab fa-html5"></i>
-                            </div>
-                            <h4>HTML5</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="95"></div>
-                            </div>
-                            <span class="skill-percent">95%</span>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon">
-                                <i class="fab fa-css3-alt"></i>
-                            </div>
-                            <h4>CSS3</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="90"></div>
-                            </div>
-                            <span class="skill-percent">90%</span>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon">
-                                <i class="fab fa-js"></i>
-                            </div>
-                            <h4>JavaScript</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="85"></div>
-                            </div>
-                            <span class="skill-percent">85%</span>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon">
-                                <i class="fab fa-react"></i>
-                            </div>
-                            <h4>React</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="80"></div>
-                            </div>
-                            <span class="skill-percent">80%</span>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon">
-                                <i class="fab fa-bootstrap"></i>
-                            </div>
-                            <h4>Bootstrap</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="88"></div>
-                            </div>
-                            <span class="skill-percent">88%</span>
-                        </div>
-                        <div class="skill-card">
-                            <div class="skill-icon">
-                                <i class="fas fa-wind"></i>
-                            </div>
-                            <h4>Tailwind CSS</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="82"></div>
-                            </div>
-                            <span class="skill-percent">82%</span>
-                        </div>
-                    </div>
-                </div>
+  <nav class="nav" id="mainNav">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-                <div class="skills-category">
-                    <div class="category-header">
-                        <i class="fas fa-server"></i>
-                        <h3>Backend Development</h3>
-                        <span class="learning-badge">Learning</span>
-                    </div>
-                    <div class="skills-grid">
-                        <div class="skill-card learning">
-                            <div class="skill-icon">
-                                <i class="fas fa-hashtag"></i>
-                            </div>
-                            <h4>C#</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="60"></div>
-                            </div>
-                            <span class="skill-percent">60%</span>
-                        </div>
-                        <div class="skill-card learning">
-                            <div class="skill-icon">
-                                <i class="fab fa-java"></i>
-                            </div>
-                            <h4>Java</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="55"></div>
-                            </div>
-                            <span class="skill-percent">55%</span>
-                        </div>
-                        <div class="skill-card learning">
-                            <div class="skill-icon">
-                                <i class="fab fa-python"></i>
-                            </div>
-                            <h4>Python</h4>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-progress="58"></div>
-                            </div>
-                            <span class="skill-percent">58%</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills-category">
-                    <div class="category-header">
-                        <i class="fas fa-tools"></i>
-                        <h3>Tools & Technologies</h3>
-                    </div>
-                    <div class="tools-grid">
-                        <div class="tool-badge">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="tool-badge">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </div>
-                        <div class="tool-badge">
-                            <i class="fas fa-code-branch"></i>
-                            <span>VS Code</span>
-                        </div>
-                        <div class="tool-badge">
-                            <i class="fab fa-figma"></i>
-                            <span>Figma</span>
-                        </div>
-                        <div class="tool-badge">
-                            <i class="fas fa-terminal"></i>
-                            <span>Terminal</span>
-                        </div>
-                        <div class="tool-badge">
-                            <i class="fab fa-npm"></i>
-                            <span>NPM</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="education" class="education-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">My Journey</span>
-                <h2 class="section-title">Education & Learning</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item" data-aos="fade-right">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>2025 - Present</span>
-                        </div>
-                        <div class="education-card current">
-                            <div class="education-icon">
-                                <i class="fas fa-university"></i>
-                            </div>
-                            <h3>Computer Science</h3>
-                            <h4>University of the People</h4>
-                            <p>
-                                Currently pursuing a Bachelor's degree in Computer Science with a focus on 
-                                software engineering, algorithms, data structures, and web technologies.
-                            </p>
-                            <div class="education-tags">
-                                <span class="tag">In Progress</span>
-                                <span class="tag">Online</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>2025 - Present</span>
-                        </div>
-                        <div class="education-card current">
-                            <div class="education-icon">
-                                <i class="fas fa-code"></i>
-                            </div>
-                            <h3>Fullstack Developer Program</h3>
-                            <h4>EllinMCC</h4>
-                            <p>
-                                Intensive training program covering frontend and backend development, focusing on 
-                                modern web technologies, frameworks, and industry best practices.
-                            </p>
-                            <div class="education-tags">
-                                <span class="tag">In Progress</span>
-                                <span class="tag">Professional Training</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-right">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">
-                            <i class="fas fa-calendar-alt"></i>
-                            <span>2023 - 2025</span>
-                        </div>
-                        <div class="education-card">
-                            <div class="education-icon">
-                                <i class="fas fa-graduation-cap"></i>
-                            </div>
-                            <h3>Preschool Education</h3>
-                            <h4>Odlar Yurdu University</h4>
-                            <p>
-                                Completed degree focusing on child development, educational psychology, and 
-                                communication skills, which enhanced my ability to understand user needs and design 
-                                intuitive interfaces.
-                            </p>
-                            <div class="education-tags">
-                                <span class="tag">Completed</span>
-                                <span class="tag">2023-2025</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="projects-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">My Work</span>
-                <h2 class="section-title">Featured Projects</h2>
-                <div class="title-underline"></div>
-            </div>
-            <div class="projects-filter">
-                <button class="filter-btn active" data-filter="all">All Projects</button>
-                <button class="filter-btn" data-filter="frontend">Frontend</button>
-                <button class="filter-btn" data-filter="discord">Discord Bots</button>
-                <button class="filter-btn" data-filter="web">Web Apps</button>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card" data-category="discord">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fab fa-discord"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/NuranaJafar" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">Discord.js</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">JSON</span>
-                        </div>
-                        <h3>Velyra Developer Community 🏰</h3>
-                        <p>A software community Discord bot with advanced features for developers, featuring styled embeds and community management tools.</p>
-                        <div class="project-tech">
-                            <i class="fab fa-discord" title="Discord"></i>
-                            <i class="fab fa-js" title="JavaScript"></i>
-                            <i class="fab fa-node-js" title="Node.js"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="frontend web">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-theater-masks"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="https://github.com/NuranaJafar" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">JavaScript</span>
-                        </div>
-                        <h3>DeryaDance Ensemble 💃</h3>
-                        <p>Modern, responsive website for a dance ensemble featuring dynamic animations, smooth scrolling, gallery with hover effects, and mobile-friendly navigation.</p>
-                        <div class="project-tech">
-                            <i class="fab fa-html5" title="HTML5"></i>
-                            <i class="fab fa-css3-alt" title="CSS3"></i>
-                            <i class="fab fa-js" title="JavaScript"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="frontend web">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-crown"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="https://github.com/NuranaJafar" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">JavaScript</span>
-                        </div>
-                        <h3>La Dominia Temporum ⏳</h3>
-                        <p>Fictional history website with Renaissance period theme, featuring luxurious design, soft color palette, interactive timeline, parallax effects, and historical narrative elements.</p>
-                        <div class="project-tech">
-                            <i class="fab fa-html5" title="HTML5"></i>
-                            <i class="fab fa-css3-alt" title="CSS3"></i>
-                            <i class="fab fa-js" title="JavaScript"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="discord">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-coins"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/NuranaJafar" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">Discord.js</span>
-                            <span class="tag">Economy</span>
-                            <span class="tag">JSON</span>
-                        </div>
-                        <h3>Discord Economy System 💰</h3>
-                        <p>Multi-tiered currency-based economy system with vault levels, security ratings, rank progression, and multi-language support (Turkish, Azerbaijani).</p>
-                        <div class="project-tech">
-                            <i class="fab fa-discord" title="Discord"></i>
-                            <i class="fab fa-js" title="JavaScript"></i>
-                            <i class="fas fa-database" title="Database"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="discord">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-user-circle"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/NuranaJafar" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">Discord.js</span>
-                            <span class="tag">Character System</span>
-                            <span class="tag">Roleplay</span>
-                        </div>
-                        <h3>Tupper Character System 🎭</h3>
-                        <p>Advanced character management system with GIF/image avatar support, roleplay ranks, achievements, interactive commands, and medieval European lore integration.</p>
-                        <div class="project-tech">
-                            <i class="fab fa-discord" title="Discord"></i>
-                            <i class="fab fa-js" title="JavaScript"></i>
-                            <i class="fas fa-image" title="Images"></i>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="frontend web">
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <i class="fas fa-shopping-cart"></i>
-                        </div>
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="#" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                                <a href="https://github.com/NuranaJafar" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span class="tag">HTML</span>
-                            <span class="tag">CSS</span>
-                            <span class="tag">JavaScript</span>
-                        </div>
-                        <h3>E-commerce Website</h3>
-                        <p>Modern, responsive e-commerce platform with clean UI/UX, interactive elements, and smooth animations.</p>
-                        <div class="project-tech">
-                            <i class="fab fa-html5" title="HTML5"></i>
-                            <i class="fab fa-css3-alt" title="CSS3"></i>
-                            <i class="fab fa-js" title="JavaScript"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label">Let's Connect</span>
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="title-underline"></div>
-                <p class="section-description">
-                    Have a project in mind or want to collaborate? I'd love to hear from you!
-                </p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <h3>Email Me</h3>
-                        <p>nuranadevelopee@gmail.com</p>
-                        <a href="mailto:nuranadevelopee@gmail.com" class="contact-link">Send Email</a>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fab fa-discord"></i>
-                        </div>
-                        <h3>Discord</h3>
-                        <p>nuranajafar</p>
-                        <a href="https://discord.com/users/nuranajafar" target="_blank" class="contact-link">Add Friend</a>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <h3>Location</h3>
-                        <p>Azerbaijan</p>
-                        <a href="https://earth.google.com/web/@42.84947991,44.94047825,1685.84620488a,2385547.21532732d,35y,0h,0t,0r/data=CgRCAggBMikKJwolCiExVzZXclUzRkltdXhmU1VteTlpZENrTHJTNFBrRzNpVU0gAToDCgEwQgIIAEoICL_uypEGEAE" class="contact-link">View Map</a>
-                    </div>
-                </div>
-                <div class="contact-form-container">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <input type="text" class="form-input" placeholder="Your Name" required>
-                            <i class="fas fa-user"></i>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" class="form-input" placeholder="Your Email" required>
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" class="form-input" placeholder="Subject" required>
-                            <i class="fas fa-tag"></i>
-                        </div>
-                        <div class="form-group">
-                            <textarea class="form-input" rows="5" placeholder="Your Message" required></textarea>
-                            <i class="fas fa-comment-dots"></i>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-submit">
-                            <span>Send Message</span>
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <h3>Nurana Jafarova</h3>
-                    <p>Fullstack Developer</p>
-                </div>
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#education">Education</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-social">
-                    <a href="https://github.com/NuranaJafar" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/nurana-jafarova-381134207" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://discord.com/users/nuranajafar" target="_blank" class="social-icon"><i class="fab fa-discord"></i></a>
-                    <a href="https://www.instagram.com/nuranadeveloper" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
-                    <a href="mailto:nuranadevelopee@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Nurana Jafarova. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <button class="scroll-to-top" id="scrollToTop">
-        <i class="fas fa-arrow-up"></i>
+  <div class="controls">
+    <button class="theme-toggle" id="themeToggle" aria-label="Change theme">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
     </button>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
 
-    <script src="js/script.js"></script>
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#hero">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#journey">Journey</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ====== HERO ====== -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-badge reveal">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      <span>Software Engineer · Backend Developer</span>
+    </div>
+    <h1 class="hero-title reveal">
+      <span class="hero-line-1">Nurana</span>
+      <span class="hero-line-2">Jafarova</span>
+    </h1>
+    <p class="hero-desc reveal">
+      I build scalable, reliable, and user-centered software solutions with a focus on backend engineering, APIs, databases, and modern application architecture.
+    </p>
+    <div class="hero-buttons reveal">
+      <a href="#projects" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        <span>View Projects</span>
+      </a>
+      <a href="#contact" class="btn-ghost">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>Contact Me</span>
+      </a>
+      <a href="https://github.com/NuranaJafar" target="_blank" rel="noopener" class="btn-ghost">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== ABOUT ====== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-label reveal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>About</span>
+    </div>
+    <h2 class="section-title reveal">A quiet engineer with a curious mind.</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Nurana Jafarova is a Software Engineer focused on backend development, software architecture, and building meaningful digital products. She enjoys transforming ideas into structured systems that feel both reliable and human.</p>
+        <p>Currently studying Computer Science, she works across web, backend, and mobile development designing APIs, shaping databases, and crafting community platforms that bring people together through technology.</p>
+      </div>
+      <div class="about-tags reveal">
+        <span>Computer Science</span>
+        <span>Web Development</span>
+        <span>Backend Systems</span>
+        <span>Mobile Apps</span>
+        <span>API Design</span>
+        <span>Databases</span>
+        <span>Community Platforms</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== SKILLS ====== -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-label reveal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <span>Skills</span>
+    </div>
+    <h2 class="section-title reveal">Tools I love working with.</h2>
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-card-header">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+          </div>
+          <h3>Programming Languages</h3>
+        </div>
+        <div class="skill-items">
+          <span>Java</span><span>JavaScript</span><span>TypeScript</span><span>Python</span><span>C#</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-header">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          </div>
+          <h3>Frontend</h3>
+        </div>
+        <div class="skill-items">
+          <span>React</span><span>Next.js</span><span>Tailwind CSS</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-header">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          </div>
+          <h3>Backend</h3>
+        </div>
+        <div class="skill-items">
+          <span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>Authentication</span><span>Server Architecture</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-header">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </div>
+          <h3>Mobile</h3>
+        </div>
+        <div class="skill-items">
+          <span>Flutter</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-card-header">
+          <div class="skill-card-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Database</h3>
+        </div>
+        <div class="skill-items">
+          <span>MongoDB</span><span>SQL Server</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====== PROJECTS ====== -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-label reveal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+      <span>Projects</span>
+    </div>
+    <h2 class="section-title reveal">Selected work.</h2>
+    <div class="project-grid">
+
+      <article class="project-card reveal">
+        <div class="card-top">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <span class="card-number">01</span>
+        </div>
+        <h3>Velyra</h3>
+        <span class="card-role">Founder & Software Developer</span>
+        <p>A technology community platform connecting developers and technology enthusiasts.</p>
+        <div class="card-tech"><span>Node.js</span><span>Discord.js</span><span>JavaScript</span></div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="card-top">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <span class="card-number">02</span>
+        </div>
+        <h3>Hogwarts / Ilvermorny RPG</h3>
+        <span class="card-role">Backend & Discord Systems Developer</span>
+        <p>A roleplay engine featuring economy, character progression, XP system, inventory, and full RPG mechanics.</p>
+        <div class="card-tech"><span>Node.js</span><span>Discord.js</span><span>MongoDB</span></div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="card-top">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <span class="card-number">03</span>
+        </div>
+        <h3>PetWalk</h3>
+        <span class="card-role">Mobile Developer</span>
+        <p>A Flutter mobile application focused on pet service management.</p>
+        <div class="card-tech"><span>Flutter</span><span>Dart</span></div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="card-top">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4c0 1.95-1.4 3.58-3.25 3.93"/><path d="M8.24 9.93C6.4 9.58 5 7.95 5 6a4 4 0 0 1 4-4"/><path d="M2 18s1.5-3 5-3 5 3 5 3"/><path d="M12 18s1.5-3 5-3 5 3 5 3"/><circle cx="7" cy="11" r="2"/><circle cx="17" cy="11" r="2"/></svg>
+          </div>
+          <span class="card-number">04</span>
+        </div>
+        <h3>AI Dost</h3>
+        <span class="card-role">Mobile Developer</span>
+        <p>An AI-powered mobile application with intelligent interaction features.</p>
+        <div class="card-tech"><span>Flutter</span><span>AI</span></div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="card-top">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <span class="card-number">05</span>
+        </div>
+        <h3>Luvia Beauty Store</h3>
+        <span class="card-role">Full-Stack Developer</span>
+        <p>A full-stack e-commerce application for a beauty store.</p>
+        <div class="card-tech"><span>ASP.NET Core</span><span>SQL Server</span></div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="card-top">
+          <div class="card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </div>
+          <span class="card-number">06</span>
+        </div>
+        <h3>Staffix</h3>
+        <span class="card-role">Developer</span>
+        <p>A job platform application connecting employers and candidates.</p>
+        <div class="card-tech"><span>Full-Stack</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====== JOURNEY ====== -->
+<section class="section" id="journey">
+  <div class="container">
+    <div class="section-label reveal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <span>Journey</span>
+    </div>
+    <h2 class="section-title reveal">A timeline of growth.</h2>
+
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="t-dot">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </span>
+        <div>
+          <h4>Began with Frontend</h4>
+          <p>First steps into web development - building interfaces and learning the craft of clean UI.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="t-dot">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+        </span>
+        <div>
+          <h4>Discovered Backend</h4>
+          <p>Dived into servers, APIs, and databases - finding a passion for system design.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="t-dot">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </span>
+        <div>
+          <h4>Built Real Applications</h4>
+          <p>Delivered full-stack and mobile apps for real users and communities.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="t-dot">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </span>
+        <div>
+          <h4>Founded Velyra</h4>
+          <p>Created a tech community platform to connect developers and learners.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="t-dot">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 6 3 6 3s3 0 6-3v-5"/></svg>
+        </span>
+        <div>
+          <h4>Computer Science Studies</h4>
+          <p>Continuing formal education while shipping products and learning every day.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ====== CONTACT ====== -->
+<section class="section contact" id="contact">
+  <div class="container contact-inner">
+    <div class="section-label reveal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <span>Contact</span>
+    </div>
+    <h2 class="section-title reveal">Let's build something together.</h2>
+    <p class="contact-sub reveal">Open to collaborations, engineering roles, and creative ideas.</p>
+    <div class="contact-links reveal">
+      <a href="https://github.com/NuranaJafar" target="_blank" rel="noopener" class="contact-link-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        <span>GitHub</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/nurana-jafarova/" target="_blank" rel="noopener" class="contact-link-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <span>LinkedIn</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+      <a href="mailto:nuranadevelopee@gmail.com" class="contact-link-item">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>nuranadevelopee@gmail.com</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+      <span>© <span id="year"></span> Nurana Jafarova</span>
+    </div>
+    <span class="footer-tag">Crafted with care & code.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
