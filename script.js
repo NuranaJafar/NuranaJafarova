@@ -1,14 +1,13 @@
 'use strict';
 const $ = (selector) => document.querySelector(selector);
-const motionToggle = $('#motionToggle');
+
 const menuButton = $('#menuButton');
 const mobileNav = $('#mobileNav');
 const portraitStage = $('#portraitStage');
 const portraitFrame = $('#portraitFrame');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let motionEnabled = !reducedMotion.matches;
-function updateMotion(){document.body.classList.toggle('no-motion',!motionEnabled);motionToggle.textContent=motionEnabled?'☾':'✳';motionToggle.setAttribute('aria-label',motionEnabled?'Turn off animations':'Turn on animations');if(!motionEnabled){portraitFrame.style.setProperty('--px','0px');portraitFrame.style.setProperty('--py','0px');portraitFrame.style.setProperty('--ry','0deg');}}
-motionToggle.addEventListener('click',()=>{motionEnabled=!motionEnabled;updateMotion()});updateMotion();
+function updateMotion(){document.body.classList.toggle('no-motion',!motionEnabled)}updateMotion();
 menuButton.addEventListener('click',()=>{const isOpen=mobileNav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(isOpen));menuButton.setAttribute('aria-label',isOpen?'Close menu':'Open menu')});
 mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mobileNav.classList.remove('open');menuButton.setAttribute('aria-expanded','false')}));
 const revealObserver = new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}})},{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
@@ -20,3 +19,6 @@ $('#year').textContent=new Date().getFullYear();
 // Dismiss the mobile menu with Escape or when clicking outside it.
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobileNav.classList.contains('open')){mobileNav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open menu');menuButton.focus()}});
 document.addEventListener('click',e=>{if(mobileNav.classList.contains('open')&&!mobileNav.contains(e.target)&&!menuButton.contains(e.target)){mobileNav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open menu')}});
+
+// Project category filtering
+document.querySelectorAll('.filter-button').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter-button').forEach(b=>{b.classList.toggle('selected',b===button);b.setAttribute('aria-pressed',String(b===button))});const category=button.dataset.filter;document.querySelectorAll('.gallery-card').forEach(card=>{card.hidden=category!=='All'&&card.dataset.category!==category})}));

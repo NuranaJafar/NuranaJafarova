@@ -1,91 +1,26 @@
-# Nurana Jafarova - Portfolio Website
+# Nurana Dreamscape V6 — Vercel-compatible static portfolio
 
-A modern, animated, and fully responsive portfolio website showcasing my skills, education, and projects as a Fullstack Developer.
+## Deploy without disconnecting Vercel
+Copy **all contents** of this folder into the root of the existing GitHub repository (not into a nested folder). Keep the existing GitHub/Vercel integration. Run `git add .`, `git commit -m "Portfolio V6 projects, pricing and SEO"`, `git push origin main`. Vercel should redeploy from the connected branch. No framework/build command is required for a static site.
 
-## Features
+## IMPORTANT: SEO domain
+The sitemap, robots.txt and Open Graph image URL currently use `https://nuranajafarova.online` as a **provisional** canonical domain. Verify that it is the actual Vercel-connected domain; if not, replace it in index.html, sitemap.xml and robots.txt before publishing.
 
-- **Modern Design**: Clean and professional design with smooth animations
-- **Fully Responsive**: Works perfectly on all devices (desktop, tablet, mobile)
-- **Interactive Elements**: 
-  - Custom cursor effects
-  - Typing animation
-  - Smooth scroll
-  - Animated skill bars
-  - Project filtering
-  - Floating particles background
-  - Hover effects throughout
-- **Sections**:
-  - Home/Hero section with animated intro
-  - About Me with floating badges
-  - Skills showcase with progress bars
-  - Education timeline
-  - Projects portfolio with filtering
-  - Contact form
-  - Footer with social links
+## Reviews
+Public reviews still require a configured Supabase backend. Add URL and publishable key to review-config.js and execute supabase-setup.sql. Without this, reviews remain **local preview only**. The V5 implementation shows a new review immediately to its author after successful database insertion and polls other open pages every 8 seconds. For a production launch, protect anonymous submissions with server-side CAPTCHA/rate limits, and add moderation/reporting. Never put service-role keys in frontend files.
 
-## Technologies Used
+## Pricing
+The 3 pricing tiers are proposed guide prices only. Confirm them and adjust the included scope before publishing. No invented clients, reviews or outcomes are included.
 
-- **Frontend**:
-  - HTML5
-  - CSS3 (Custom animations, gradients, flexbox, grid)
-  - JavaScript (ES6+)
-  - Font Awesome icons
-  - Google Fonts (Poppins, Playfair Display)
+## Project art
+12 separate illustrations cropped from a custom-generated 4×3 art sheet. They are illustrative rather than real product screenshots. Individual project pages are under /projects/.
 
-## Installation
+## Testing
+Open index.html with VS Code Live Server and test at mobile/tablet/desktop widths. Run Lighthouse after deploying to measure real SEO, accessibility and performance. An automatic visual browser audit was not performed.
 
-1. Clone or download this repository
-2. Open `index.html` in your browser
-3. No build process required!
 
-## Customization
-
-### Colors
-Edit the CSS variables in `css/style.css`:
-```css
-:root {
-    --primary-color: #6366f1;
-    --secondary-color: #8b5cf6;
-    --accent-color: #ec4899;
-    /* ... more colors */
-}
-```
-
-### Content
-- Update personal information in `index.html`
-- Replace placeholder icons with your actual images
-- Modify project cards with your real projects
-- Update social media links
-
-### Contact Form
-The contact form currently shows a success message without actually sending emails. To make it functional:
-1. Integrate with a backend service (e.g., EmailJS, Formspree)
-2. Or connect to your own server-side email handler
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-## Performance
-
-- Optimized animations using CSS transforms
-- Lazy loading for images
-- Efficient scroll event handling with RequestAnimationFrame
-- Minimal dependencies (only Font Awesome CDN)
-
-## License
-
-Free to use for personal and commercial projects.
-
-## Contact
-
-**Nurana Jafarova**
-- Email: nurana.jafarova@email.com
-- Location: Azerbaijan
-
----
-
-Developed with 💜 by Nurana Jafarova
+## V7 Soft Cloud update
+- Softer project archive, full-bleed decorative background, refined filters and cards.
+- Pricing cards redesigned with irregular cloud-shaped glass prices (guide prices unchanged).
+- Review bubbles use irregular cloud silhouettes; Supabase configuration requirements remain unchanged.
+- Generated artwork: assets/cloud-dreamscape.webp.
